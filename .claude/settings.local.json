@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo:*)",
+      "Bash(npx prisma:*)",
+      "Bash(grep -q \"^\\\\.env$\" /Users/hideyuki.kurata/Desktop/test_app/.gitignore)",
+      "Bash(npm install:*)",
+      "Bash(npx auth:*)",
+      "Bash(npm run:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m 'Add authentication and database support:*)"
+    ]
+  }
+}
