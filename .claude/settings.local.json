@@ -9,7 +9,22 @@
       "Bash(npm run:*)",
       "Bash(npm uninstall:*)",
       "Bash(git add:*)",
-      "Bash(git commit -m 'Add authentication and database support:*)"
+      "Bash(git commit -m 'Add authentication and database support:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(vercel link:*)",
+      "Bash(vercel postgres:*)",
+      "Bash(vercel storage:*)",
+      "Bash(vercel env:*)",
+      "Bash(vercel --prod)",
+      "Bash(vercel logs:*)",
+      "Bash(vercel inspect:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://test-94vx4jset-kurachi009.vercel.app/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://testapp-vert-three.vercel.app/)",
+      "Bash(curl -s https://testapp-vert-three.vercel.app/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://testapp-vert-three.vercel.app/api/auth/callback/github)",
+      "Bash(curl -s https://testapp-vert-three.vercel.app/api/auth/providers)",
+      "Bash(curl -s \"https://testapp-vert-three.vercel.app/api/auth/session\")"
     ]
   }
 }
